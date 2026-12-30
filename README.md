@@ -21,7 +21,7 @@
 ### Асосий ҳаволалар
 
 - **Ўзбекча:** Аллоҳнинг гўзал исмлари (`alloh-uz.png`), Қуръони Карим (`quron.png`), Имом Бухорийнинг «Саҳиҳ» тўплами (`buxoriy.JPG`), Имом Нававий (`qirq-hadis.png`), зикр ва дуолар (`zikr.png`), Отамга (`otamga.png`), Муҳим (`muhim.png`), Ҳайвонлар овози (`hayvonlar.jpg`), Изоҳли луғат (`izoh.png`) ва Овқат (`ovqat.png`).
-- **Арабча:** أسماء الله الحسنى (`alloh-uz.png`), صحيح البخاري (`buxoriy.JPG`), بصائر (`basoir.png`) ва луғатлар тўплами (`mojam.PNG`).
+- **Арабча:** أسماء الله الحسنى (`alloh-uz.png`), صحيح البخاري (`buxoriy.JPG`), بصائر (`basoir.png`) (`mojam.PNG` — Arab луғати ўзбекча бўлимга ўтказилди).
 - **Windows:** Намоз — GitHub репозиториясига ҳавола (`namoz.png`).
 
 ### Instagram
