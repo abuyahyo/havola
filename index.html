@@ -38,7 +38,7 @@
     <script>
         try {
             var l = localStorage.getItem('havola-lang');
-            if (l === 'ar' || l === 'windows') document.documentElement.setAttribute('data-lang', l);
+            if (l === 'windows') document.documentElement.setAttribute('data-lang', l);
         } catch (e) {}
     </script>
 
@@ -248,9 +248,8 @@
         }
 
         /* Бўлим алмаштириш — кўриниш / яшириш */
-        :root[data-lang="uz"] :is(.lang-ar, .lang-windows),
-        :root[data-lang="ar"] :is(.lang-uz, .lang-windows),
-        :root[data-lang="windows"] :is(.lang-uz, .lang-ar) {
+        :root[data-lang="uz"] .lang-windows,
+        :root[data-lang="windows"] .lang-uz {
             display: none;
         }
 
@@ -461,12 +460,9 @@
     <header class="hero" role="banner">
         <div class="hero-content">
             <p class="bismillah lang-uz">Меҳрибон ва раҳмли Аллоҳнинг исми билан</p>
-            <p class="bismillah lang-ar" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
             <div class="rule" aria-hidden="true"></div>
             <h1 class="name lang-uz">Исмоил Дилмурод ўғли</h1>
-            <h1 class="name lang-ar" lang="ar" dir="rtl">إسماعيل بن دلمراد</h1>
             <p class="role lang-uz">Шахсий саҳифа</p>
-            <p class="role lang-ar" lang="ar" dir="rtl">صفحة شخصية</p>
         </div>
     </header>
 
@@ -474,7 +470,6 @@
         <nav class="lang-switcher" role="group" aria-label="Тилни танлаш">
             <button type="button" class="lang-btn" data-lang="uz">Ўзбекча</button>
             <span class="sep" aria-hidden="true">·</span>
-            <button type="button" class="lang-btn" data-lang="ar" lang="ar">العربية</button>
             <span class="sep" aria-hidden="true">·</span>
             <button type="button" class="lang-btn" data-lang="windows" lang="en">Windows</button>
         </nav>
@@ -560,31 +555,7 @@
                 <span class="entry-arrow" aria-hidden="true">›</span>
             </a>
 
-            <a href="https://abuyahyo.github.io/alloh/" class="entry lang-ar" rel="noopener" lang="ar" dir="rtl">
-                <img class="entry-icon" src="alloh-uz.png" alt="" width="44" height="44" loading="lazy" decoding="async">
-                <span class="entry-body">
-                    <span class="entry-title">أسماء الله الحسنى</span>
-                </span>
-                <span class="entry-arrow" aria-hidden="true">›</span>
-            </a>
-
-            <a href="https://abuyahyo.github.io/buxoriy/ar/" class="entry lang-ar" rel="noopener" lang="ar" dir="rtl">
-                <img class="entry-icon" src="buxoriy.JPG" alt="" width="44" height="44" loading="lazy" decoding="async">
-                <span class="entry-body">
-                    <span class="entry-title">صحيح البخاري</span>
-                </span>
-                <span class="entry-arrow" aria-hidden="true">›</span>
-            </a>
-
-            <a href="https://abuyahyo.github.io/basoir/" class="entry lang-ar" rel="noopener" lang="ar" dir="rtl">
-                <img class="entry-icon" src="basoir.png" alt="" width="44" height="44" loading="lazy" decoding="async">
-                <span class="entry-body">
-                    <span class="entry-title">بصائر</span>
-                </span>
-                <span class="entry-arrow" aria-hidden="true">›</span>
-            </a>
-
-            <a href="https://abuyahyo.github.io/arab/" class="entry lang-uz" rel="noopener">
+<a href="https://abuyahyo.github.io/arab/" class="entry lang-uz" rel="noopener">
                 <img class="entry-icon" src="mojam.PNG" alt="" width="44" height="44" loading="lazy" decoding="async">
                 <span class="entry-body">
                     <span class="entry-title">Arab — Arabcha–O‘zbekcha lug‘at</span>
@@ -660,20 +631,8 @@
             </a>
         </nav>
 
-        <p class="section-label lang-ar">Instagram</p>
-        <nav class="entries lang-ar" aria-label="صفحات إنستغرام">
-            <a href="https://www.instagram.com/alloh_arrohman" class="entry lang-ar" rel="noopener" lang="ar" dir="rtl">
-                <img class="entry-icon" src="alloh-uz.png" alt="" width="44" height="44" loading="lazy" decoding="async">
-                <span class="entry-body">
-                    <span class="entry-title">الله الرحمن</span>
-                </span>
-                <span class="entry-arrow" aria-hidden="true">›</span>
-            </a>
-        </nav>
-
-        <footer class="colophon">
+<footer class="colophon">
             <p class="lang-uz">Аллоҳ бизни муваффақ қилсин</p>
-            <p class="arabic lang-ar" lang="ar" dir="rtl">وَفِّقْنَا اللَّهُ</p>
         </footer>
     </main>
 
@@ -691,7 +650,7 @@
                 try { localStorage.setItem(KEY, lang); } catch (e) {}
             }
 
-            var allowed = ['uz', 'ar', 'windows'];
+            var allowed = ['uz', 'windows'];
             var saved;
             try { saved = localStorage.getItem(KEY); } catch (e) {}
             apply(allowed.indexOf(saved) >= 0 ? saved : 'uz');
